@@ -1,0 +1,65 @@
+name: smart_shopping_list
+description: A smart shopping list application with barcode scanning, location reminders, and budget tracking.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Database
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  path_provider: ^2.1.1
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Location Services
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+  
+  # Barcode Scanner
+  mobile_scanner: ^3.5.5
+  
+  # Image Picker
+  image_picker: ^1.0.4
+  
+  # Local Notifications
+  flutter_local_notifications: ^19.5.0
+
+  # Permissions
+  permission_handler: ^11.1.0
+  
+  # Charts
+  fl_chart: ^0.65.0
+  
+  # UUID Generation
+  uuid: ^4.2.1
+  
+  # Date Formatting
+  intl: ^0.18.1
+  
+  # Share functionality
+  share_plus: ^7.2.1
+  
+  # Shared Preferences
+  shared_preferences: ^2.2.2
+  
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
